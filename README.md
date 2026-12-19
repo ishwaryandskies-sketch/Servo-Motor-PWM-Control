@@ -55,5 +55,3 @@ The project successfully demonstrates PWM-based servo motor positioning using Ar
 
 ---
 
-Assessment: UNLOX – Assessment 4
-Task: Q4.1 – Servo Motor PWM Control
