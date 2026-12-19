@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "author": "Exported from Mokxi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico1",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "srv1",
+      "top": 57.6,
+      "left": 172.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "v_srv1_VCC",
+      "top": 96,
+      "left": 153.6,
+      "attrs": {},
+      "rotate": 90
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "g_srv1_GND",
+      "top": 124.8,
+      "left": 144,
+      "attrs": {},
+      "rotate": 90
+    }
+  ],
+  "connections": [
+    [
+      "g_srv1_GND:GND",
+      "srv1:GND",
+      "black",
+      []
+    ],
+    [
+      "pico1:GP16",
+      "srv1:PWM",
+      "green",
+      []
+    ],
+    [
+      "srv1:V+",
+      "v_srv1_VCC:VCC",
+      "red",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
